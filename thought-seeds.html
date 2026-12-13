@@ -1,1 +1,275 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thought Seeds — Privacy Policy | WSHVerseLabs</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#252c2b;font:16px/1.75 system-ui,sans-serif}main,header,footer{max-width:850px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid #d7d9d2}a{color:#315b50;text-underline-offset:4px}header a{font-weight:700;text-decoration:none}article{background:#fff;border:1px solid #dedfd8;border-top:5px solid var(--accent);border-radius:12px;padding:clamp(22px,5vw,48px)}h1,h2{font-family:Georgia,serif;line-height:1.25}h1{font-size:clamp(32px,5vw,48px);margin:12px 0}h2{font-size:23px;margin-top:32px}small,.meta,footer{color:#59635e}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:var(--accent)}.lead{font-size:19px}.tile{display:block;border:1px solid #dedfd8;border-left:4px solid var(--accent);padding:20px;margin:16px 0;border-radius:8px;text-decoration:none;color:inherit}.tile strong{font: bold 24px Georgia,serif}.tile span{display:block;color:#59635e}code{overflow-wrap:anywhere}li{margin:8px 0}a:focus-visible{outline:3px solid #315b50;outline-offset:4px}</style></head><body style="--accent:#496a3b"><header><a href="index.html">WSHVerseLabs</a><a href="index.html">Privacy policies</a></header><main><article><div class="eyebrow">Chrome extension · Privacy policy</div><h1>Thought Seeds</h1><p class="lead">From inspiration to creation.</p><p class="meta">Version 1.0.1 · Effective December 11, 2026</p><h2>Overview</h2><p>Thought Seeds is a private, offline creative workspace. WSHVerseLabs does not collect, transmit, store on external servers, sell or share your personal information or creative content.</p><h2>Local storage and encryption</h2><p>Creative records, categories, tags, source titles, source URLs and unfinished drafts are stored locally in <code>chrome.storage.local</code>, encrypted using AES-256-GCM with a password-derived key using PBKDF2-HMAC-SHA-256 (600,000 iterations).</p><p>While unlocked, the session key is temporarily held in volatile <code>chrome.storage.session</code>. The extension is designed to clear it on manual lock, browser restart or the selected inactivity timeout (5, 10, 15 or 30 minutes). Browser scheduling may affect background cleanup timing.</p><h2>Right-click text capture</h2><p>When you select text and choose Plant in Thought Seeds, the selected text and active tab title and URL are temporarily held in volatile session storage pending processing. Unselected webpage content is not accessed. Pending captures are designed to expire after 30 minutes, with cleanup also associated with closing the originating tab. Saved creative records are encrypted.</p><h2>Permissions</h2><ul><li><strong>storage:</strong> encrypted records and temporary session state.</li><li><strong>contextMenus:</strong> deliberate right-click text capture.</li><li><strong>activeTab:</strong> source tab title and URL for capture.</li><li><strong>alarms:</strong> inactivity locking and pending capture cleanup.</li></ul><h2>Network activity and bundled assets</h2><p>The extension makes no external network requests. Fonts (Lora, Inter and Noto Nastaliq Urdu) and icons are bundled locally. There are no analytics, crash reporters, telemetry, advertisements or user accounts.</p><h2>Data retention and control</h2><p>You can edit or delete any seed, export an encrypted backup or uninstall the extension to remove local extension data. Exported backups remain under your control. Forgotten passwords cannot be recovered because there is no server or password-reset service.</p><p><a href="index.html">All privacy policies</a></p></article></main><footer>WSHVerseLabs · A World of Creative Possibilities.</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Thought Seeds — Privacy Policy | WSHVerseLabs</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f5f4ef;
+            color: #252c2b;
+            font: 16px/1.75 system-ui, sans-serif;
+        }
+
+        main, header, footer {
+            max-width: 850px;
+            margin: auto;
+            padding: 24px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            border-bottom: 1px solid #d7d9d2;
+        }
+
+        a {
+            color: #315b50;
+            text-underline-offset: 4px;
+        }
+
+        header a {
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        article {
+            background: #fff;
+            border: 1px solid #dedfd8;
+            border-top: 5px solid var(--accent);
+            border-radius: 12px;
+            padding: clamp(22px, 5vw, 48px);
+        }
+
+        h1, h2 {
+            font-family: Georgia, serif;
+            line-height: 1.25;
+        }
+
+        h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin: 12px 0;
+        }
+
+        h2 {
+            font-size: 23px;
+            margin-top: 32px;
+        }
+
+        small, .meta, footer {
+            color: #59635e;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .lead {
+            font-size: 19px;
+        }
+
+        .tile {
+            display: block;
+            border: 1px solid #dedfd8;
+            border-left: 4px solid var(--accent);
+            padding: 20px;
+            margin: 16px 0;
+            border-radius: 8px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .tile strong {
+            font: bold 24px Georgia, serif;
+        }
+
+        .tile span {
+            display: block;
+            color: #59635e;
+        }
+
+        code {
+            overflow-wrap: anywhere;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #315b50;
+            outline-offset: 4px;
+        }
+    </style>
+</head>
+
+<body style="--accent:#496a3b">
+
+    <header>
+        <a href="index.html">WSHVerseLabs</a>
+        <a href="index.html">Privacy policies</a>
+    </header>
+
+    <main>
+        <article>
+
+            <div class="eyebrow">
+                Chrome extension · Privacy policy
+            </div>
+
+            <h1>Thought Seeds</h1>
+
+            <p class="lead">
+                From inspiration to creation.
+            </p>
+
+            <p class="meta">
+                Version 1.0.1 · Effective December 11, 2026
+            </p>
+
+            <h2>Overview</h2>
+
+            <p>
+                Thought Seeds is a private, offline creative
+                workspace. WSHVerseLabs does not collect,
+                transmit, store on external servers, sell
+                or share your personal information or
+                creative content.
+            </p>
+
+            <h2>Local storage and encryption</h2>
+
+            <p>
+                Creative records, categories, tags, source
+                titles, source URLs and unfinished drafts
+                are stored locally in
+                <code>chrome.storage.local</code>,
+                encrypted using AES-256-GCM with a
+                password-derived key using
+                PBKDF2-HMAC-SHA-256 (600,000 iterations).
+            </p>
+
+            <p>
+                While unlocked, the session key is
+                temporarily held in volatile
+                <code>chrome.storage.session</code>.
+
+                The extension is designed to clear it
+                on manual lock, browser restart or the
+                selected inactivity timeout
+                (5, 10, 15 or 30 minutes).
+
+                Browser scheduling may affect background
+                cleanup timing.
+            </p>
+
+            <h2>Right-click text capture</h2>
+
+            <p>
+                When you select text and choose
+                Plant in Thought Seeds, the selected text
+                and active tab title and URL are temporarily
+                held in volatile session storage pending
+                processing.
+
+                Unselected webpage content is not accessed.
+
+                Pending captures are designed to expire
+                after 30 minutes, with cleanup also
+                associated with closing the originating tab.
+
+                Saved creative records are encrypted.
+            </p>
+
+            <h2>Permissions</h2>
+
+            <ul>
+                <li>
+                    <strong>storage:</strong>
+                    encrypted records and temporary
+                    session state.
+                </li>
+
+                <li>
+                    <strong>contextMenus:</strong>
+                    deliberate right-click text capture.
+                </li>
+
+                <li>
+                    <strong>activeTab:</strong>
+                    source tab title and URL for capture.
+                </li>
+
+                <li>
+                    <strong>alarms:</strong>
+                    inactivity locking and pending
+                    capture cleanup.
+                </li>
+            </ul>
+
+            <h2>Network activity and bundled assets</h2>
+
+            <p>
+                The extension makes no external network
+                requests.
+
+                Fonts (Lora, Inter and Noto Nastaliq Urdu)
+                and icons are bundled locally.
+
+                There are no analytics, crash reporters,
+                telemetry, advertisements or user accounts.
+            </p>
+
+            <h2>Data retention and control</h2>
+
+            <p>
+                You can edit or delete any seed, export
+                an encrypted backup or uninstall the
+                extension to remove local extension data.
+
+                Exported backups remain under your control.
+
+                Forgotten passwords cannot be recovered
+                because there is no server or
+                password-reset service.
+            </p>
+
+            <h2>Chrome Web Store Limited Use Compliance</h2>
+
+            <p>
+                WSHVerseLabs' handling of user data complies
+                with the Chrome Web Store User Data Policy,
+                including its Limited Use requirements.
+            </p>
+
+            <p>
+                <a href="https://developer.chrome.com/docs/webstore/program-policies/">
+                    Chrome Web Store Developer Program Policies
+                </a>
+            </p>
+
+            <p>
+                <a href="index.html">All privacy policies</a>
+            </p>
+
+        </article>
+    </main>
+
+    <footer>
+        WSHVerseLabs · A World of Creative Possibilities.
+    </footer>
+
+</body>
+</html>
